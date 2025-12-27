@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+.github
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# PyTorch
+*.pth
+*.pt
+*.onnx
+
+# Outputs
+outputs
+experiments
+checkpoints/
+!checkpoints/.gitkeep
+runs/
+!runs/.gitkeep
+configs/
+experiments/*.json
+!experiments/.gitkeep
+evaluation_results/
+outputs/visualizations/
+outputs/*.png
+*.png
+*.jpg
+*.jpeg
+
+# Dataset (não commitar imagens)
+train/images/*.jpg
+train/images/*.png
+
+# Logs
+*.log
+nohup.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
+*.backup
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Keep structure
+!.gitkeep
+!docs/
+!utils/
+!analysis/
+!archive/
+
+# Keep specific files
+!README.md
+!README_UNET.md
+!requirements.txt
+!quick_start.sh
+!dataset.py
+!model.py
+!train.py
+!evaluate.py
+
+# dataset
+train

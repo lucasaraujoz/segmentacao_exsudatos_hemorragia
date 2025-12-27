@@ -1,0 +1,51 @@
+
+
+ run_experiment.py  ⭐ Script completo (treino+teste)
+ train.py           Treino standalone
+ evaluate.py        Avaliação standalone
+ dataset.py         Dataset PyTorch
+ model.py           Arquitetura U-Net
+ README.md          Documentação principal
+ README_UNET.md     Documentação detalhada
+ PROJECT_INDEX.md   ndice de navegação
+ quick_start.sh     Setup rpido
+ requirements.txt   Dependências
+
+ train/             Dataset FGADR (images + labels)
+ splits/            Train/val/test splits
+ experiments/       ⭐ Relatórios de experimentos
+ checkpoints/       Modelos salvos (só best_model.pth)
+ runs/              TensorBoard logs
+ evaluation_results/Resultados de teste + visualizações
+ docs/              Documentação completa (10 arquivos)
+ utils/             Scripts auxiliares (5 scripts)
+ analysis/          Estatísticas do dataset
+ outputs/           Visualizações antigas
+ archive/           Arquivos de referência
+
+ utils/cleanup_checkpoints.py     ⭐ Limpar checkpoints antigos
+ utils/dataset_analysis_report.py Análise do dataset
+ utils/prepare_unet_data.py       Preparar dados
+ utils/test_pipeline.py           Teste rápido
+ utils/data.py                    Preparação de dados
+
+ docs/COMO_USAR.md            ⭐ Guia de uso completo
+ docs/RESUMO_PIPELINE.md      Overview do pipeline
+ docs/EXPERIMENTOS.md         Template de experimentos
+ docs/COMANDOS_UTEIS.md       Comandos úteis
+ docs/RELATORIO_TESTES.md     Testes do pipeline
+ ... (+ 5 documentos)
+
+ experiments/RESULTADO_EXPERIMENTO_01.md  Baseline (10 épocas)
+ checkpoints/unet_resnet34_20251227_024307/
+   └── best_model.pth                       280 MB
+ runs/unet_resnet34_20251227_024307/      TensorBoard
+ evaluation_results/
+    ├── test_results.json
+    ├── patch_results.json
+    └── visualizations/ (20 imagens)
+
+
+ RAIZ LIMPA: 10 arquivos essenciais
+ TUDO ORGANIZADO: Fácil de navegar
+ PRONTO PARA PRODUÇÃO: Pipeline completo

@@ -1,0 +1,19 @@
+{
+  "total_images": 2289,
+  "total_labels": 2289,
+  "total_exams": 383,
+  "patches_he_or_ex": 1705,
+  "patches_he_only": 720,
+  "patches_ex_only": 384,
+  "patches_he_and_ex": 601,
+  "exams_with_he": 294,
+  "exams_with_ex": 245,
+  "annotation_counts": {
+    "1": 5165,
+    "0": 5897,
+    "2": 13787,
+    "3": 820
+  },
+  "issues": [],
+  "warnings": []
+}

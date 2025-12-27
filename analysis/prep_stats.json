@@ -1,0 +1,16 @@
+{
+  "total_images": 2289,
+  "total_labels": 2289,
+  "total_exams": 383,
+  "exams_with_target_classes": 327,
+  "target_classes": [
+    1,
+    2
+  ],
+  "patches_per_exam": {
+    "mean": 5.976501305483029,
+    "median": 6.0,
+    "min": 1,
+    "max": 12
+  }
+}
